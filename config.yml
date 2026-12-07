@@ -54,17 +54,17 @@ params:
     profileMode:
           enabled: true
           title: Andrei Tuta
-          subtitle: "Software Engineer & Tinkerer"
+          subtitle: "Tinkerer"
           imageUrl: picture.jpeg
           imageWidth: 160
           imageHeight: 160
           buttons:
             - name: Projects
               url: projects/
+            - name: Coaching
+              url: swimming/
             - name: Mandarin studies 
               url: mandarin/
-            # - name: Books
-              # url: books/
             # - name: Courses
               # url: courses/
             - name: Tags
